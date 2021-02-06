@@ -13,7 +13,7 @@
 * Software Installation or Email Setup
 * Virtual Reality Setup
 * Hardware Installation
-* One-Hour Computer Training
+* One-On-One Training
 
 
 
